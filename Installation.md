@@ -22,3 +22,4 @@
     ```
     git clone https://github.com/SaintRyoh/rabbithole.git
     ```
+ 5. Then log out and log back into your profile (or restart machine)
