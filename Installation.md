@@ -12,7 +12,7 @@
    - 2a. Once in the `LXQT Session Settings` make sure to select `Basic Settings` from the left hand menu.
    - 2b. Under `Basic settings > Window Manager` select `awesome` from the provided dropdown menu.
 
-   ![image](https://user-images.githubusercontent.com/1348719/206598062-5598424a-88ac-4564-a524-6eaf909585fa.png)
+       ![image](https://user-images.githubusercontent.com/1348719/206598062-5598424a-88ac-4564-a524-6eaf909585fa.png)
 
  3. Navigate to your dot-config directory.
     ```
