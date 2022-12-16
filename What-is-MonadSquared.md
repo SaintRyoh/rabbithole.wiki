@@ -1,5 +1,6 @@
 # Overview
-![rabbitholediagram drawio](https://user-images.githubusercontent.com/14931827/206823327-d6d7219f-e752-4ccf-a4c4-96596d48ba4b.png)
+
+![rabbitholediagram drawio](https://user-images.githubusercontent.com/14931827/208043639-2de010a1-7edf-408f-ad88-e09226cbdc91.png)
 
 # Background
 Post lockdown I found myself working from multiple locations with my laptop: from home and from cafes. While at Home I had two external monitors that I could hook up to my laptop, but when traveling, I naturally only had my laptop screen. If I began a project at home, then decided I needed a change of scenery I'd have to prepare myself to restore all my windows into a mobile workflow. Likewise once I returned home and reconnected my external monitors I'd have to reposition everything back into a workflow that worked for me. This process was very tedious, and added to it was that I'm sometimes working on multiple things asynchronously and projects might get mixed up. 
