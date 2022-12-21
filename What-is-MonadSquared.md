@@ -9,18 +9,9 @@ I needed a way to pack up and work from anywhere without the cost of interruptin
 
 Like AwesomeWM there's still the concept of "tags" to group together windows into a user-defined layout. But these tags are now distributed across all usable screens into an Xmonad-like workspace to keep you organized between screen configurations. Finally, you're able to have many of these workspaces that you can switch based on the task. It's like if Xmonad workspaces were nested into MATE workspaces.
 
-# Goals and Targets
-* Ability to group applications into tags
-* Ability to group tags into workspaces
-* Ability to navigate windows manager using keyboard or mouse
+# Existing solutions
+On Windows, when connecting additional monitors, your desktop is stretched across the new monitors effectively creating one big desktop. Likewise, when disconnecting monitors your desktop shrinks and the windows from the disconnected monitor will merge into one of the primary screens. When reconnecting monitors the desktop is stretched again, and the user will have to manually move his applications to the new screen.
 
-
-# Use Cases
--  As a Linx User -  I want to be able to organize windows into workspaces and have them keep a memory of where I place them.
-
-
-# Requirements
-- As a system. I shall remember where users place applications no matter what screens are connencted.
 
 
 # Design Elements (proposed solution)
