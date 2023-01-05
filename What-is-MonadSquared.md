@@ -12,7 +12,14 @@ Like AwesomeWM there's still the concept of "tags" to group together windows int
 # Existing solutions
 On Windows, when connecting additional monitors, your desktop is stretched across the new monitors effectively creating one big desktop. Likewise, when disconnecting monitors your desktop shrinks and the windows from the disconnected monitor will merge into one of the primary screens. When reconnecting monitors the desktop is stretched again, and the user will have to manually move his applications to the new screen.
 
+On the latest version of macOS, virtual desktops are called "Spaces." Spaces allow you to create multiple virtual desktops and switch between them easily. You can use Spaces to organize your work by grouping related windows together on a single virtual desktop, or by separating work and personal windows onto different virtual desktops.
 
+## macOS
+On the latest version of macOS, virtual desktops are called "Spaces." Spaces allow you to create multiple virtual desktops and switch between them easily. You can use Spaces to organize your work by grouping related windows together on a single virtual desktop, or by separating work and personal windows onto different virtual desktops.
+
+On macOS, you can use multiple monitors with Spaces to create a more immersive and organized computing experience. When using multiple monitors with Spaces, each monitor can display a different Space, or you can span a single Space across multiple monitors.
+
+Once your monitors are set up, you can use the Mission Control preferences to specify how you want your Spaces to be displayed on the monitors. You can choose to have each monitor display a different Space, or you can span a single Space across all of your monitors.
 
 # Design Elements (proposed solution)
 (Here we start explaining the overall design of the workspaces)
