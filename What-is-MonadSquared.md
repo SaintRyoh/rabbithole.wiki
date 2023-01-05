@@ -23,6 +23,9 @@ Once your monitors are set up, you can use the Mission Control preferences to sp
 
 # Design Elements (proposed solution)
 (Here we start explaining the overall design of the workspaces)
+In the rabbithole window manager, virtual desktops, or "tags," can be organized into larger groups called "workspaces." This allows you to further categorize and organize your work by grouping related tags together in a single workspace. For example, you could create a workspace for all of your programming-related tags, and another workspace for all of your personal tags.
+
+By using workspaces to group related tags together, you can easily switch between different sets of tags and focus on specific tasks or projects. You can also use workspaces to separate work and personal tags, or to divide tags by client or team. Using workspaces can help you stay organized and more productive by allowing you to quickly access the tags that you need for a particular task or project.
 
 ## What are workspaces
 (Here we descibe the overarching idea of a workspace/global workspace)
@@ -36,3 +39,10 @@ Alternative Solutions
 (how do tags link to workspaces etc etc)
 
 # Open Questions
+
+# FAQ
+How does your system differ from MacOs:
+
+On macOS, virtual desktops are called "Spaces." Spaces allow you to create multiple virtual desktops and switch between them easily, which can be helpful for organizing your work or separating work and personal windows. In a similar way, your window manager's workspaces allow you to group related tags together and quickly switch between them to focus on specific tasks or projects.
+
+One key difference between Spaces on macOS and workspaces in your window manager is that workspaces can contain multiple tags, while each Space on macOS is a single virtual desktop. This allows workspaces in your window manager to provide a more granular level of organization, as you can group together multiple tags that are related to a specific task or project. In contrast, each Space on macOS functions as an independent virtual desktop, and you would need to switch between multiple Spaces to access different sets of windows.
