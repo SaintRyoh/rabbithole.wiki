@@ -1,6 +1,9 @@
 ## Overview:
 Project RHXP is a graphical user interface (GUI) for the rabbithole window manager, which allows users to easily switch between workspaces and organize their windows. The application will communicate with the window manager via a command line interface (rhxp-cli) and will be written in Python using the QT library.
 
+![rhxp drawio](https://user-images.githubusercontent.com/14931827/214705790-97cb1b72-571c-4a67-8cbc-841afc219d57.png)
+
+
 ## Functionality:
 
 Switch between workspaces: Users will be able to switch between different workspaces, which are similar to virtual desktops in Windows and MacOS.
