@@ -1,4 +1,5 @@
-General idea/architecture
+## General idea/architecture
+
 Rabbithole is a window manager that combines concepts from multiple window managers like Xmonad and AwesomeWM into one solution that keeps you organized while moving between docked and mobile setups.
 
 The core of the project is the "rabbithole window manager" which is responsible for managing the windows on your screen. The "rhxp-cli" is a command line interface that allows you to control and manipulate the window manager, making it easy to automate tasks and customize the window manager to fit your needs (this will be familiar to those using bspwm).
