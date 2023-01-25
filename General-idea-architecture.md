@@ -1,4 +1,3 @@
-## General idea/architecture
 
 Rabbithole is a window manager that combines concepts from multiple window managers like Xmonad and AwesomeWM into one solution that keeps you organized while moving between docked and mobile setups.
 
