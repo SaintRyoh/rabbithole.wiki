@@ -1,7 +1,3 @@
-## Title
-
-[Brief summary of the issue]
-
 ## Description
 
 [Detailed explanation of the issue, including error messages, steps to reproduce, and expected behavior]
