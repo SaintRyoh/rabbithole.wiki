@@ -8,6 +8,14 @@
 2. [Step 2]
 3. [Step 3]
 
+## Expected behavior
+
+[What you expected to happen]
+
+## Actual behavior
+
+[What actually happened]
+
 ## Screenshots
 
 [Screenshots or images that will help understand the issue]
