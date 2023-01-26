@@ -15,8 +15,12 @@
 ## Environment
 
 - Operating System: [Operating System and version]
-- Browser: [Browser and version]
-- Other relevant software: [Name and version]
+- Desktop Environment: [Browser and version]
+
+### Default Environment
+- Operating System: Garuda Linux
+- Desktop Environment: LXQT
+
 
 ## Additional Information
 
