@@ -1,10 +1,15 @@
 # Table of Contents
 
 I. Introduction
+
 II. Percentage of Developers Who Work Remotely
+
 III. Percentage of Developers Who Work from Multiple Locations
+
 IV. Usage of Linux among Remote Developers
+
 V. Conclusion
+
 VI. Sources
 
 ## I. Introduction
